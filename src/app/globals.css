@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --ifa-orange: #f64a00;
+  --ifa-dark: #0e1422;
+  --ifa-navy: #161c2d;
+  --ifa-text: #666666;
+  --font-heading: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ifa-text);
+  background: #ffffff;
+}
+
+::selection {
+  background: var(--ifa-orange);
+  color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f2f2f2;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ifa-navy);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ifa-orange);
+}
+
+.ifa-input {
+  width: 100%;
+  border-radius: 2px;
+  border: 1px solid #e2e2e2;
+  background: #ffffff;
+  padding: 0.75rem 1rem;
+  font-size: 0.92rem;
+  color: #161c2d;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.ifa-input:focus {
+  border-color: var(--ifa-orange);
+  box-shadow: 0 0 0 3px rgba(246, 74, 0, 0.12);
+}
+
+.ifa-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #161c2d;
+}
+
+.ifa-label .required {
+  color: var(--ifa-orange);
+}
+
+.ifa-file {
+  width: 100%;
+  border-radius: 2px;
+  border: 1px dashed #c9c9c9;
+  background: #f7f7f7;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.85rem;
+  color: #555555;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.ifa-file:hover {
+  border-color: var(--ifa-orange);
+}
+
+.ifa-file::file-selector-button {
+  margin-right: 0.8rem;
+  border: 0;
+  border-radius: 2px;
+  background: var(--ifa-navy);
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ifa-file::file-selector-button:hover {
+  background: var(--ifa-orange);
+}
+
+.ifa-prose p {
+  line-height: 1.85;
+}
+
+.ifa-prose p + p {
+  margin-top: 1rem;
+}
