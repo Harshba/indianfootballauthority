@@ -38,9 +38,9 @@ export default function Header() {
   return (
     <header className="relative z-50">
       {/* Top bar */}
-      <div className="hidden bg-[#161C2D] text-[0.82rem] text-white/85 md:block">
-        <div className="mx-auto flex max-w-[1200px] items-center justify-between px-5 py-2">
-          <div className="flex items-center gap-3">
+      <div className="bg-[#161C2D] text-[0.7rem] text-white/85 sm:text-[0.82rem]">
+        <div className="mx-auto flex max-w-[1200px] flex-col gap-2 px-4 py-2 sm:px-5 md:flex-row md:items-center md:justify-between">
+          <div className="flex items-center gap-2 sm:gap-3">
             <span className="font-medium text-white">Follow Us:</span>
             <div className="flex items-center gap-2">
               {socialLinks.map((social) => (
@@ -48,7 +48,7 @@ export default function Header() {
                   key={social.label}
                   href={social.href}
                   aria-label={social.label}
-                  className="grid h-7 w-7 place-items-center rounded-full bg-white/10 transition hover:bg-[#f64a00] hover:text-white"
+                  className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white/10 transition hover:bg-[#f64a00] hover:text-white"
                 >
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     {social.label === "Instagram" ? (
@@ -81,17 +81,17 @@ export default function Header() {
               ))}
             </div>
           </div>
-          <div className="flex items-center gap-7">
-            <a href="mailto:indianfootballauthorities@gmail.com" className="flex items-center gap-2 transition hover:text-[#f64a00]">
+          <div className="flex min-w-0 flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-1 md:gap-7">
+            <a href="mailto:indianfootballauthorities@gmail.com" className="flex min-w-0 items-center gap-2 transition hover:text-[#f64a00]">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="14" rx="2" />
                 <path d="M3 7l9 6 9-6" />
               </svg>
-              <span>
+              <span className="break-all">
                 <span className="font-semibold text-white">Email:</span> indianfootballauthorities@gmail.com
               </span>
             </a>
-            <a href="tel:+919034117877" className="flex items-center gap-2 transition hover:text-[#f64a00]">
+            <a href="tel:+919034117877" className="flex items-center gap-2 whitespace-nowrap transition hover:text-[#f64a00]">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                 <path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
               </svg>
